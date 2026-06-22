@@ -1,0 +1,23 @@
+<html><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>explore the web!</title>
+</head>
+<body>
+    <h1>Explore the web</h1>
+    <p>Here are some of the most amazing websites on the internet.click any link to visit!!</p>
+
+
+    <h2>explore space</h2>
+ <p>visit <a href="https://www.nasa.gov/">NASA</a>- live rocket launches, missions and more.</p>
+ <p>see the deepest images of space at <a href="https://science.nasa.gov/mission/webb/">James webb telescope</a></p>
+
+<h2>learn something new</h2>
+<p>visit <a href="https://www.wikipedia.org/">wikipedia</a>the worlds largest free encyclopedia.</p>
+
+
+
+</body>
+</html>
